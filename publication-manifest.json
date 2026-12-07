@@ -1,0 +1,39 @@
+{
+  "product": "WorkClips",
+  "operator": "Michael Breibart trading as newGen Data",
+  "baseUrl": "https://neurologicalmichael.github.io/workclips-policies",
+  "documents": [
+    {
+      "route": "terms",
+      "title": "WorkClips Terms of Use",
+      "contentHash": "9d5b954532dc2b7e00a31f915ccd9f43f71c721b97100786fc7874f28cfb67d1",
+      "effectiveDate": "2026-12-06",
+      "url": "https://neurologicalmichael.github.io/workclips-policies/terms/",
+      "source": "sources/TERMS.md"
+    },
+    {
+      "route": "privacy",
+      "title": "WorkClips Privacy Policy",
+      "contentHash": "5b544efa8dd8bf6c87cc7510934840cb50ebe354dd9e13f9052c5246270453cc",
+      "effectiveDate": "2026-12-06",
+      "url": "https://neurologicalmichael.github.io/workclips-policies/privacy/",
+      "source": "sources/PRIVACY.md"
+    },
+    {
+      "route": "footage-consent",
+      "title": "WorkClips Workplace Footage Agreement",
+      "contentHash": "fe80e9f3789113b80b2e193b89cf3d7dab7381a16d379933cbbbf5c2362fd4e5",
+      "effectiveDate": "2026-12-06",
+      "url": "https://neurologicalmichael.github.io/workclips-policies/footage-consent/",
+      "source": "sources/FOOTAGE_CONSENT.md"
+    },
+    {
+      "route": "retention",
+      "title": "WorkClips Retention and Deletion Policy",
+      "contentHash": "34ebf0af6321449e1967566945609e4e9e2f00cb2f42d5d1353071bd7a2eb125",
+      "effectiveDate": "2026-12-06",
+      "url": "https://neurologicalmichael.github.io/workclips-policies/retention/",
+      "source": "sources/RETENTION.md"
+    }
+  ]
+}
